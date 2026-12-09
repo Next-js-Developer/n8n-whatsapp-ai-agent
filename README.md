@@ -3,10 +3,18 @@
 An AI chatbot on WhatsApp, built with **n8n**. A user sends a message on WhatsApp, the AI agent understands it, can read data from Google Sheets, and replies automatically on WhatsApp.
 
 ## Demo
+<img width="461" height="560" alt="workflow" src="https://github.com/user-attachments/assets/c75e64fe-faff-458c-add3-929430f5534b" />
 
-![Workflow](screenshots/workflow.png)
+<img width="1305" height="595" alt="linke" src="https://github.com/user-attachments/assets/7149e3fd-666e-41c3-81da-958c6616f60e" />
 
-<!-- Add a short demo video or GIF here -->
+<img width="1286" height="643" alt="n8n" src="https://github.com/user-attachments/assets/e4c9e8eb-298e-4c38-92c1-676dac205e45" />
+
+
+
+
+
+
+
 
 ## How it works
 
@@ -64,4 +72,4 @@ WhatsApp Send Message (reply to the user)
 - Add more tools (booking, order status)
 - Add support for voice notes and images
 
-> Note: No API keys or tokens are stored in this repository. Add your own credentials in n8n.
+
